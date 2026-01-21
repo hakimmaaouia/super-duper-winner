@@ -1,4 +1,5 @@
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
+import { Toaster } from 'react-hot-toast';
 import { AuthProvider } from './context/AuthContext';
 import { ThemeProvider } from './context/ThemeContext';
 import { Layout } from './components/Layout';
@@ -25,6 +26,7 @@ import { PatientProfile } from './pages/patient/PatientProfile';
 function App() {
   return (
     <ThemeProvider>
+      <Toaster position="top-right" />
       <AuthProvider>
         <Router>
           <Routes>
