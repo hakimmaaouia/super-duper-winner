@@ -11,16 +11,20 @@
     "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0"
   },
   "dependencies": {
+    "@hookform/resolvers": "^5.2.2",
+    "axios": "^1.6.2",
+    "clsx": "^2.0.0",
+    "date-fns": "^2.30.0",
+    "lucide-react": "^0.294.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
+    "react-hook-form": "^7.71.1",
+    "react-hot-toast": "^2.6.0",
     "react-router-dom": "^6.20.1",
-    "axios": "^1.6.2",
-    "socket.io-client": "^4.6.1",
     "recharts": "^2.10.3",
-    "lucide-react": "^0.294.0",
-    "date-fns": "^2.30.0",
-    "clsx": "^2.0.0",
-    "tailwind-merge": "^2.1.0"
+    "socket.io-client": "^4.6.1",
+    "tailwind-merge": "^2.1.0",
+    "zod": "^4.3.5"
   },
   "devDependencies": {
     "@types/react": "^18.2.43",
@@ -35,4 +39,3 @@
     "vitest": "^1.0.4"
   }
 }
-
